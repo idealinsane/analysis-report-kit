@@ -9,7 +9,7 @@ description: "Use when creating, revising, or generating a Korean analysis repor
 
 ## 시작과 빌드
 
-`assets/`가 빈 프로젝트다. 작업 폴더에 `cp -R assets/. <폴더>/`로 복사하고 `start.md`를 `report.md`로 쓴다. Node.js 20 이상, Pandoc, Chrome, 한국어 글꼴이 필요하다.
+`assets/`가 빈 프로젝트다. 작업 폴더에 `cp -R assets/. <폴더>/`로 복사하고 `start.md`를 `report.md`로 쓴다. Node.js 20 이상, Pandoc, Chrome(HTML/CSS를 PDF로 인쇄), 한국어 글꼴이 필요하다.
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
