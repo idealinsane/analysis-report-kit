@@ -1,0 +1,16 @@
+{
+  "name": "analysis-report-pandoc",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1",
+    "pdf-lib": "1.17.1"
+  }
+}

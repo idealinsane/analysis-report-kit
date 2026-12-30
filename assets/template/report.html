@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>$title$</title>
+<link rel="stylesheet" href="template/style.css"></head>
+<body class="$if(finalized)$finished$else$draft$endif$">
+<main>
+$if(finalized)$<section id="toc" class="tocpage">
+<h1>$title$</h1>
+<p class="report-context">$edition$</p>
+<h2>목차</h2>
+<div class="toc-list">
+<a class="toc-row" href="#overview"><span class="toc-no">01</span><span class="toc-title">사건 개요</span><span class="toc-page" data-toc="overview">00</span></a>
+$if(roles)$<a class="toc-row" href="#roles"><span class="toc-no">02</span><span class="toc-title">공격자·피해자·영향 대상의 관계</span><span class="toc-page" data-toc="roles">00</span></a>$endif$
+$if(topology)$<a class="toc-row" href="#topology"><span class="toc-no">03</span><span class="toc-title">전체 자산 토폴로지와 사건 발생 순서</span><span class="toc-page" data-toc="topology">00</span></a>$endif$
+$if(events)$<a class="toc-row" href="#details"><span class="toc-no">04</span><span class="toc-title">사건별 상세 분석</span><span class="toc-page" data-toc="details">00</span></a>$for(events)$<a class="toc-sub" href="#$events.id$"><span class="toc-title">$events.name$</span><span class="toc-page" data-toc="$events.id$">00</span></a>$endfor$$endif$
+$if(impact)$<a class="toc-row" href="#impact"><span class="toc-no">05</span><span class="toc-title">최종 영향</span><span class="toc-page" data-toc="impact">00</span></a>$endif$
+$if(responses)$<a class="toc-row" href="#responses"><span class="toc-no">06</span><span class="toc-title">대응 및 우선순위</span><span class="toc-page" data-toc="responses">00</span></a>$endif$
+$if(retrospective)$<a class="toc-row" href="#lessons"><span class="toc-no">07</span><span class="toc-title">분석에서 얻은 교훈</span><span class="toc-page" data-toc="lessons">00</span></a>$endif$
+$if(sources)$<a class="toc-row" href="#sources"><span class="toc-no">08</span><span class="toc-title">근거 자료</span><span class="toc-page" data-toc="sources">00</span></a>$endif$
+</div>
+</section>$endif$
+<section id="overview" class="cover">
+$if(finalized)$$else$<div class="edition"><span>분석 진행 중</span> $edition$</div>
+<h1>$title$</h1>$endif$
+<div class="cap"><b>01</b>사건 개요</div>
+$if(overview.headline)$<div class="lead">$overview.headline$</div>$endif$$if(overview.summary)$<div class="summary">$overview.summary$</div>$endif$$if(overview.scope)$<div class="sub">$overview.scope$</div>$endif$
+$if(overview.pending)$<aside><b>다음 확인 과제</b>$overview.pending$</aside>$endif$
+$if(overview)$$else$<aside>아직 사건 개요를 작성하지 않았습니다.</aside>$endif$
+$if(roles)$<section id="roles">
+<div class="cap"><b>02</b>공격자·피해자·영향 대상의 관계</div>
+$if(roles.figure)$<img src="$roles.figure$" alt="주체와 영향 대상의 관계">$endif$$if(roles.description)$<div class="">$roles.description$</div>$endif$$if(roles.basis)$<div class="sub">$roles.basis$</div>$endif$
+</section>$endif$
+$if(overview.points)$<div class="points"><h3>주요 확인 내용과 범위</h3>$for(overview.points)$<div class="row"><b>$overview.points.label$</b><div>$overview.points.text$</div></div>$endfor$</div>$endif$
+$if(finalized)$<nav>$if(topology)$<a href="#topology">전체 자산과 순서</a>$endif$$if(events)$<a href="#details">사건별 분석</a>$endif$$if(impact)$<a href="#impact">영향 범위</a>$endif$$if(responses)$<a href="#responses">대응</a>$endif$$if(sources)$<a href="#sources">근거 자료</a>$endif$</nav>$endif$
+</section>
+$if(topology)$<section id="topology" class="chapter">
+<div class="cap"><b>03</b>전체 자산 토폴로지와 사건 발생 순서</div>
+<h2>자산 연결을 따라 확인된 영향 경로</h2>
+$if(topology.description)$<div class="">$topology.description$</div>$endif$$if(topology.figure)$<img src="$topology.figure$" alt="자산 위에 표시한 사건의 위치와 순서">$endif$
+$if(events)$<h3>사건별 분석 목록</h3><div class="index">$for(events)$<a href="#$events.id$"><span><b>$events.name$</b> $events.asset$ · $events.time$</span><div>$events.fact$</div></a>$endfor$</div>$endif$
+$if(topology.note)$<aside><b>해석할 때 주의할 점</b>$topology.note$</aside>$endif$
+</section>$endif$
+$if(events)$<section id="details">
+$for(events)$<article class="event chapter" id="$events.id$">
+<div class="ribbon"><div class="cap"><b>04</b>사건별 상세 분석</div></div>
+<h2>$events.name$</h2><div class="position">$events.asset$ $if(events.time)$<span>$events.time$</span>$endif$</div>
+$if(events.fact)$<div class="fact">$events.fact$</div>$endif$
+$if(events.known)$<div class="known"><h3>당시 확보한 정보</h3><ul>$for(events.known)$<li>$events.known$</li>$endfor$</ul></div>$endif$
+$for(events.questions)$<section class="question">
+<div class="answer-block"><h3>$events.questions.question$</h3>
+<div class="answer $if(events.questions.figure)$withart$endif$">$if(events.questions.figure)$<img src="$events.questions.figure$" alt="질문의 근거와 결론">$endif$
+<div>$if(events.questions.answer)$$if(events.questions.status)$<div class="tag">$events.questions.status$</div>$endif$$if(events.questions.answer)$<div class="verdict">$events.questions.answer$</div>$endif$$else$<span class="tag waiting">판단 대기</span>$endif$
+$if(events.questions.basis)$<div class="basis">$events.questions.basis$</div>$endif$$if(events.questions.pending)$<div class="pending">$events.questions.pending$</div>$endif$</div></div></div>
+$for(events.questions.history)$<div class="record">
+$if(events.questions.history.stage)$<h4>$events.questions.history.stage$ $if(events.questions.history.actor)$<small>$events.questions.history.actor$</small>$endif$</h4>$else$$if(events.questions.history.actor)$<div class="sub">$events.questions.history.actor$</div>$endif$$endif$
+$if(events.questions.history.inputs)$<div class="row"><b>검토 정보</b><div>$events.questions.history.inputs$</div></div>$endif$
+$if(events.questions.history.hypotheses)$<div class="row"><b>당시 가설</b><ul>$for(events.questions.history.hypotheses)$<li>$events.questions.history.hypotheses$</li>$endfor$</ul></div>$endif$
+$if(events.questions.history.judgment)$<div class="row"><b>당시 판단</b><div>$events.questions.history.judgment$</div></div>$endif$
+$if(events.questions.history.reason)$<div class="row"><b>선택 이유</b><div>$events.questions.history.reason$</div></div>$endif$
+$if(events.questions.history.action)$<div class="row"><b>실제 검토</b><div>$events.questions.history.action$</div></div>$endif$
+$if(events.questions.history.result)$<div class="row"><b>실제 결과</b><div>$events.questions.history.result$</div></div>$endif$
+$if(events.questions.history.failure)$<div class="row"><b>실패 원인</b><div>$events.questions.history.failure$</div></div>$endif$
+$if(events.questions.history.limit)$<div class="row"><b>판단의 한계</b><div>$events.questions.history.limit$</div></div>$endif$
+$if(events.questions.history.reassessment)$<div class="row"><b>재평가</b><div>$events.questions.history.reassessment$</div></div>$endif$
+</div>$endfor$
+</section>$endfor$
+$if(events.evidence)$<section class="evidence">
+<h3>확인 자료</h3>
+<div class="evidence-grid">
+$for(events.evidence)$<figure class="evidence-item$if(events.evidence.wide)$ wide$endif$">
+$if(events.evidence.image)$<img src="$events.evidence.image$" alt="$events.evidence.label$ 확인 자료">$endif$
+<div class="evidence-copy">$if(events.evidence.label)$<h4>$events.evidence.label$</h4>$endif$$if(events.evidence.text)$<p>$events.evidence.text$</p>$endif$$if(events.evidence.caption)$<figcaption>$events.evidence.caption$</figcaption>$endif$</div>
+</figure>$endfor$
+</div>
+</section>$endif$
+$if(events.pending)$<div class="pending">$events.pending$</div>$endif$
+$if(events.next)$<aside><b>다음 사건과의 연결</b>$events.next$</aside>$else$$if(impact)$<aside><a href="#impact">전체 영향과 대응 보기</a></aside>$endif$$endif$
+</article>$endfor$</section>$endif$
+<div class="close chapter">
+$if(impact)$<section id="impact"><div class="cap"><b>05</b>$if(finalized)$최종 영향$else$현재까지 확인한 영향$endif$</div>
+$if(impact.question)$<h2>$impact.question$</h2>$endif$
+<div class="answer $if(impact.figure)$withart$endif$">$if(impact.figure)$<img src="$impact.figure$" alt="영향 범위를 뒷받침하는 근거">$endif$<div>$if(impact.confirmed)$<div class="verdict">$impact.confirmed$</div>$endif$$if(impact.excluded)$<div class="row"><b>제외 범위</b><div>$impact.excluded$</div></div>$endif$$if(impact.unknown)$<div class="basis">$impact.unknown$</div>$endif$$if(impact.pending)$<div class="pending">$impact.pending$</div>$endif$</div></div></section>$endif$
+$if(responses)$<section id="responses"><div class="cap"><b>06</b>대응 및 우선순위</div>
+$for(responses)$<div class="record"><h4>$responses.measure$ <small>$responses.status$</small></h4>$if(responses.prerequisite)$<div class="">$responses.prerequisite$</div>$endif$$if(responses.reason)$<div class="">$responses.reason$</div>$endif$</div>$endfor$</section>$endif$
+$if(retrospective)$<section id="lessons"><div class="cap"><b>07</b>분석에서 얻은 교훈</div><div class="lessons">$retrospective$</div></section>$endif$
+</div>
+$if(sources)$<section id="sources" class="chapter"><div class="cap"><b>08</b>근거 자료</div>
+$if(finalized)$<h2>판단에 사용한 원문과 확인 범위</h2>$endif$
+$if(sourceNote)$<p class="sub">$sourceNote$</p>$endif$
+$for(sources)$<div class="ref" id="$sources.id$"><div class="ribbon"><h4>$sources.name$</h4><span>$sources.original$</span></div><div class="loc">$sources.locator$</div>$sources.supports$</div>$endfor$
+$if(finalized)$<nav><a href="#overview">첫 장으로</a></nav>$endif$
+</section>$endif$
+</main></body></html>

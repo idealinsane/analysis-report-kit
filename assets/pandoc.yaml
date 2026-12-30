@@ -1,0 +1,6 @@
+from: markdown-smart-raw_html-raw_tex
+standalone: true
+to: html5
+wrap: none
+template: template/report.html
+fail-if-warnings: true

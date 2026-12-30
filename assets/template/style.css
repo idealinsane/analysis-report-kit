@@ -1,0 +1,72 @@
+@page{size:A4;margin:21mm 16mm 19mm}*{box-sizing:border-box}body,h1,h2,h3,h4,p,ul,figure{margin:0;padding:0}body{color:#1e3345;font:10.65pt/1.53 'Apple SD Gothic Neo','Noto Sans CJK KR','Malgun Gothic',sans-serif;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere;print-color-adjust:exact;-webkit-print-color-adjust:exact}a{color:#006862;text-decoration:underline;text-underline-offset:.7mm;font-weight:600}h1,h2,h3,h4,.lead{line-height:1.32;letter-spacing:-.035em;color:#112e44;break-after:avoid}h1{font-size:25pt;margin:3.3mm 0 6.5mm}h2{font-size:20pt;margin:2.8mm 0 3mm}h3{font-size:13pt;margin:4.8mm 0 2mm}h4{font-size:11.6pt}small,.sub,.loc,.edition,.ribbon a{color:#4a6376;font-size:9.3pt;line-height:1.5;letter-spacing:0}small{padding-left:2.2mm;font-weight:500}.sub,.basis{margin-top:1.8mm}.cap,.position,.edition,.ribbon,nav{display:flex;align-items:center;gap:3mm}.cap,.position{font-size:10.6pt;font-weight:700;color:#00635d;break-after:avoid}.cap b,.edition span,.tag{background:#075e5a;color:white;padding:.65mm 2.1mm;font-size:9.1pt;line-height:1.4;font-weight:700;letter-spacing:.02em}.position span{border-left:1px solid #94adb5;padding-left:3mm;color:#506575;font-weight:500}.lead{font-size:15.2pt;font-weight:700;margin:2.8mm 0}.summary,.fact{font-size:11.2pt}.fact{margin-top:3.3mm}.ribbon{justify-content:space-between}.ribbon a,.ref a{color:#00655c}.chapter{break-before:page}.close:not(:has(section)),nav:empty{display:none}.draft .chapter{break-before:auto;margin-top:6mm}.draft .edition span,.waiting{background:#99520f}.draft .pending{margin-top:2mm}.draft .answer{border-color:#c69653}.draft .cap{color:#80501e}img{display:block;width:100%;height:auto;max-height:82mm;object-fit:contain;margin:4mm auto;break-inside:avoid}#roles,#responses,#lessons{margin-top:6.6mm}#roles{border-top:1px solid #bdd0d7;padding-top:4.8mm}#roles img{margin:4.8mm 0}nav{margin-top:6mm;gap:6mm;font-size:9.6pt;border-top:1px solid #bbcdd4;padding-top:3mm;flex-wrap:wrap}.row{display:grid;grid-template-columns:25mm 1fr;gap:2mm;padding:.74mm 0;font-size:10.2pt;line-height:1.48;break-inside:avoid}.row b{color:#165b60;font-size:9.6pt}.points .row{grid-template-columns:32mm 1fr;padding:2.5mm 2mm;border-top:1px solid #cbdbdf}.points h3{margin-top:6.3mm}.index{counter-reset:item}.index>a{display:block;position:relative;counter-increment:item;text-decoration:none;font-weight:400;color:#233849;padding:3.3mm 1mm 3.3mm 12mm;border-top:1px solid #bdcfd6;font-size:10.1pt;break-inside:avoid}.index>a:before{content:counter(item,decimal-leading-zero);position:absolute;left:0;font-size:13pt;font-weight:700;color:#087369}.index span{font-size:9.5pt;color:#4a6376}.index b{font-size:11.4pt;color:#075d57;padding-right:3mm}.index div{margin-top:.85mm}#topology img{margin:7mm 0}aside,.lessons{margin-top:4mm;padding:3mm 4mm;background:#edf6f4;border-left:.9mm solid #15766b;font-size:10.2pt;break-inside:avoid}aside b{color:#075f59;margin-right:3mm}ul{padding-left:5.2mm}li::marker{color:#07746a}li+li{margin-top:.7mm}.known{font-size:10.35pt}.question h3{font-size:14pt;margin:4.3mm 0 2.2mm}.answer-block,.answer,.record,.ref{break-inside:avoid}.answer{border-top:.4mm solid #658a98;padding:3mm 0 1mm}.withart{display:grid;align-items:center;grid-template-columns:65mm 1fr;gap:6mm}.answer img{margin:0;width:100%}.tag{display:inline-block;margin-bottom:1.4mm}.verdict{font-size:11.6pt;font-weight:700;line-height:1.46}.basis{font-size:10.1pt}.record,.ref{border-top:1px solid #bed0d6;margin-top:3mm;padding-top:2.7mm}.record h4{margin-bottom:1.2mm}.record .row:last-child:has(a){font-size:9.35pt}.close .record{font-size:10.4pt;margin-top:3.3mm;padding-top:3.1mm}.close .record .sub{margin-top:1mm}.lessons p+p{margin-top:2mm}.ref{font-size:10.15pt;margin-top:3.6mm;padding-top:3.5mm}.ref .loc{font-size:9pt;margin:.8mm 0;color:#516b7e}.ref span{font-size:9pt}.ref h4{font-size:11.4pt}p{orphans:2;widows:2}@media screen{main{width:min(178mm,94vw);margin:8mm auto}.chapter{margin-top:9mm}}
+.finished .withart{grid-template-columns:77mm 1fr;gap:6mm}.finished .record{margin-top:3.8mm;padding-top:3.2mm}.finished .event .row{padding:.9mm 0}.finished .event .known{margin:5mm 0}.finished .event aside{margin-top:5mm}.finished .index>a{padding-top:4.1mm;padding-bottom:4.1mm}.finished #topology img,.finished #roles img{width:100%;margin-left:0}.finished #roles{margin-top:8mm}.finished #roles img{margin-top:6mm;margin-bottom:6mm}.finished .points .row{padding:3mm 2mm}.draft #sources .ref{margin-top:2.2mm;padding-top:2mm}.draft #sources .cap{break-after:avoid}.draft .chapter{margin-top:4mm}.draft h1{font-size:22pt;margin-bottom:4mm}.draft .fact{margin-top:2mm}.draft .known h3{margin-top:3mm}.draft .answer{padding-top:2mm}.draft .record{margin-top:1.6mm;padding-top:1.5mm}.draft .pending{margin-top:1.2mm}.draft .close:not(:has(section)){display:none}.draft #sources:has(.ref:only-of-type){break-inside:avoid}
+
+.finished nav{display:none}
+.finished .event.chapter{break-before:auto;margin-top:7mm}
+.finished #details>.event:first-child{break-before:page;margin-top:0}
+.finished #details>.event:first-child h2{margin-top:2mm}
+
+.finished #topology img{width:92%;margin:4mm auto}
+.finished #topology .index>a{padding-top:3mm;padding-bottom:3mm}
+.finished #topology aside{margin-top:3mm}
+
+.finished .close.chapter{break-before:auto;margin-top:8mm}
+.finished .close.chapter .cap{margin-top:3mm}
+
+.evidence{margin-top:5mm}
+.evidence h3{margin:0 0 2mm}
+.evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4mm 5mm;align-items:start}
+.evidence-item{margin:0;min-width:0;border-top:.3mm solid #b8ced5;padding:2.5mm 0 0;break-inside:avoid}
+.evidence-item.wide,.evidence-grid>:only-child,.evidence-item:not(:has(img)){grid-column:1/-1}
+.evidence-item img{display:block;width:100%;height:auto;max-height:74mm;object-fit:contain;object-position:left top;margin:0 0 2mm;border:.2mm solid #c4d4d9;background:#fff}
+.evidence-item.wide img{max-height:68mm;width:auto;max-width:100%;margin-left:auto;margin-right:auto}
+.evidence-copy h4{font-size:10.1pt;color:#075f59;margin:0 0 1.1mm}
+.evidence-copy p,.evidence-copy figcaption{font-size:9.55pt;line-height:1.44;margin:0}
+.evidence-copy figcaption{color:#223d50}
+.evidence-source{font-size:8.8pt;margin-top:1.2mm}
+.evidence-item:not(:has(img)) .evidence-copy{padding:1.6mm 3mm;border-left:.8mm solid #15766b;background:#eff6f4}
+
+/* 검정 기본, 강조는 파랑·빨강만 사용; 표 형태는 행과 열마다 셀 선을 둔다. */
+:root{--emphasis-blue:#1864ab;--emphasis-red:#c92a2a}
+body,h1,h2,h3,h4,.lead,a,small,.sub,.loc,.edition,.ribbon a,.position,.position span,.cap,.row b,.index>a,.index>a:before,.index span,.index b,.ref .loc,aside b,.evidence-copy h4,.evidence-copy figcaption,.evidence-copy p,.evidence-copy figcaption,.evidence-source{color:#000}
+a,.ribbon a,.ref a{text-decoration-thickness:.2mm}
+/* 장식색을 없앤 챕터 번호·판 표시·상태 태그 */
+.cap b,.edition span{background:#fff;color:#000;border:.25mm solid #000}
+.tag{background:#fff;color:#000;border:.25mm solid #000}
+.waiting,.draft .edition span{background:#fff;color:var(--emphasis-red);border-color:var(--emphasis-red)}
+.draft .answer{border-color:var(--emphasis-red)}
+.draft .cap{color:#000}
+/* 회색조 표면. 유색 배경과 유색 글자는 쓰지 않는다. */
+aside,.lessons{background:#f4f4f4;border-left:.75mm solid #000;color:#000}
+.evidence-item:not(:has(img)) .evidence-copy{background:#f4f4f4;border-left:.75mm solid #000;color:#000}
+.evidence-item{border-top:.25mm solid #000}
+.evidence-item img{border:.2mm solid #555;background:#fff}
+#roles,nav,.record,.ref,.answer{border-color:#000}
+li::marker{color:#000}
+/* 표 형태의 한 줄을 하나의 표 행으로 두고 좌우 셀에 세로 구분선을 둔다. */
+.row{display:grid;grid-template-columns:25mm 1fr;gap:0;padding:0;margin-top:.8mm;border:.18mm solid #000;color:#000;background:#fff}
+.row+.row{margin-top:-.18mm}
+.row>b{display:flex;align-items:center;min-width:0;margin:0;padding:1mm 2mm;border-right:.18mm solid #000;color:#000;font-weight:700;font-size:9.6pt;line-height:1.42}
+.row>div{min-width:0;padding:1mm 2mm;color:#000}
+.points .row{grid-template-columns:32mm 1fr;padding:0;border:.18mm solid #000}
+.finished .event .row,.finished .points .row{padding:0}
+/* 강조: 대표 답과 명시적으로 표시한 경계만 색을 허용한다. */
+.verdict{color:var(--emphasis-blue)}
+.blue{color:var(--emphasis-blue)}
+.red{color:var(--emphasis-red)}
+.pending{color:var(--emphasis-red)}
+
+.tocpage{break-before:auto;break-after:page;padding-top:7mm}
+.tocpage h2{font-size:27pt;margin:2.4mm 0 6mm;letter-spacing:-.04em}
+.toc-list{border-top:.4mm solid #000}
+.toc-row,.toc-sub{display:grid;align-items:baseline;color:#000;text-decoration:none;font-weight:400;border-bottom:.18mm solid #000}
+.toc-row{grid-template-columns:13mm 1fr 12mm;padding:2.7mm 1.2mm;font-size:10.9pt;line-height:1.4}
+.toc-row .toc-no,.toc-row .toc-title{font-weight:700}
+.toc-sub{grid-template-columns:1fr 12mm;padding:1.55mm 1.2mm 1.55mm 13mm;font-size:9.8pt;line-height:1.38}
+.toc-sub .toc-title:before{content:"— ";font-weight:400}
+.toc-page{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.pending{color:var(--emphasis-red)}
+
+.tocpage .edition{margin-bottom:2.5mm}
+.tocpage h1{margin:0 0 2.6mm}
+.tocpage .report-context{font-size:10.3pt;line-height:1.5;margin:0 0 7mm;max-width:164mm;letter-spacing:-.01em}
