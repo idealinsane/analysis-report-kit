@@ -80,9 +80,9 @@ node build.cjs report.md
 
 ## 다이어그램
 
-관계도와 판단도는 [Diagram Design System](https://github.com/idealinsane/diagram-design-system)으로 만듭니다. `.mmd`와 설정 파일에서 생성한 SVG를 `diagrams/`에 두고 YAML의 `figure`로 가리킵니다. 편집용 Excalidraw 원본도 같은 이름으로 보관합니다.
+관계도와 판단도는 [Diagram Design System](https://github.com/idealinsane/diagram-design-system)으로 만듭니다. 자산 관계와 사건 배치는 `topology`로, 관측 기록에서 추론과 대표 답으로 이어지는 판단과 기각·보류 대안은 `judgment`로 만듭니다. 판단도는 Mermaid가 아니라 `steps`·`alternatives` JSON 모델을 사용합니다. 생성한 SVG를 `diagrams/`에 두고 YAML의 `figure`로 가리키며, 편집용 Excalidraw 원본과 입력 모델도 함께 보관합니다.
 
-전체도에는 확인된 사건만, 판단도에는 질문 하나와 대표 답 하나만 둡니다. 주석 지시선은 방향 없이 요소에 닿게 하고, 사건 순서는 번호와 순서 화살표로만 나타냅니다. 흐름도에 주 경로 밖 노드가 없으면 비어 있는 분기 영역을 그리지 않습니다.
+도식 요구가 DDS가 이미 지원하는 모드보다 먼저입니다. 필요한 도형이 없으면 내용을 줄이지 말고 DDS에 모드나 기능을 먼저 추가합니다. 전체도에는 확인된 사건만, 판단도에는 질문 하나와 대표 답 하나만 둡니다. 주석 지시선은 방향 없이 요소에 닿게 하고, 사건 순서는 번호와 순서 화살표로만 나타냅니다. 흐름도에 주 경로 밖 노드가 없으면 비어 있는 분기 영역을 그리지 않습니다.
 
 ## 빌드가 확인하는 것
 

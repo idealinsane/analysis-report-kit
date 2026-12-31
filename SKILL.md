@@ -73,9 +73,9 @@ node build.cjs report.md
 
 ## 다이어그램
 
-`diagram-design-system`을 따라 `.mmd`와 `.config.json`에서 공식 변환기로 `.svg`와 `.excalidraw`를 생성한다. SVG를 손으로 고치지 않는다.
+`diagram-design-system`을 따르고 공식 변환기로 `.svg`와 `.excalidraw`를 생성한다. SVG를 손으로 고치지 않는다. 필요한 도식이 DDS의 현재 모드에 없다고 해서 내용을 줄이거나 다른 도형에 억지로 맞추지 않는다. 필요한 도형을 먼저 정의하고 DDS에 그 모드나 기능을 추가한 뒤 사용한다.
 
-- 관계도·전체도는 `topology`, 사건별 판단은 질문 하나당 `flow` 하나다.
+- 관계도·전체도는 `topology`, 관측 기록에서 추론과 대표 답으로 이어지고 기각·보류 대안을 함께 보여 주는 판단도는 `judgment`를 쓴다. 판단도는 질문 하나당 하나다. `judgment` 입력은 Mermaid 대신 `steps`·`alternatives`·선택 `emphasis`를 가진 JSON이며, 마지막 `steps` 하나만 `answer`다. 절차나 경로 자체가 질문의 핵심이면 `flow`를 쓴다.
 - `layers.annotations` 지시선은 무방향 선과 끝점을 쓴다. 순서는 `layers.order`의 번호와 순서 화살표만 나타낸다. `directionalLeaders`는 방향 자체가 의미일 때만 예외다.
 - 주 경로 밖 노드가 없는 `flow`에는 `분기 · 대안` 레인을 그리지 않는다.
 - 보고서에 `해석할 때 주의할 점` aside를 되살리지 않는다.
