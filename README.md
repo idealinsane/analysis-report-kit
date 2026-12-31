@@ -16,10 +16,8 @@
 |---|---|---|
 | 원고 | `report.md` | YAML에 분석 내용, 사건·질문·판단 이력, 확인 자료를 적고 `diagrams/`의 도식을 참조합니다. |
 | 도식 | `diagrams/` | Diagram Design System(DDS)으로 만든 SVG와 Excalidraw, 입력 파일을 보관합니다. `report.md`의 `figure`가 SVG를 가리킵니다. |
-| 빌드 | `assets/` | 새 보고서에 복사하는 시작 원고, Pandoc 템플릿, 인쇄용 CSS, `build.cjs`가 있습니다. `build.cjs`가 HTML 조립과 PDF 인쇄, 검사를 실행합니다. |
-| 출력 | `output/` | 빌드 결과인 `report.pdf`, `report.html`과 구조 검사 결과인 `report.check.json`을 둡니다. |
-
-`report.check.json`은 빌드가 자동으로 남기는 구조 검사 결과입니다. 첫 쪽 목차 여부, 목차 쪽 번호, 필수 절·질문·도식 누락, 깨진 링크, 질문형 제목을 확인하며, 사람의 판단이나 문장 품질을 평가하지 않습니다.
+| 빌드 | `assets/` | 새 보고서에 복사하는 시작 원고, Pandoc 템플릿, 인쇄용 CSS, `build.cjs`가 있습니다. `build.cjs`가 원고와 도식을 PDF로 빌드합니다. |
+| 출력 | `output/` | 최종 보고서인 `report.pdf`를 만듭니다. |
 
 보고서 쪽은 필요한 도식의 유형과 노드·관계·순서·강조를 먼저 기술합니다. DDS는 그 입력을 SVG와 Excalidraw로 렌더링하고, 빌드 스크립트는 완성된 SVG를 참조할 뿐 DDS를 실행하지 않습니다.
 
@@ -37,4 +35,4 @@ node build.cjs report.md
 
 Node.js 20 이상, Pandoc, Chrome 또는 Chromium이 필요합니다. 실행 파일 위치를 자동으로 찾지 못하면 `PANDOC`과 `CHROME_PATH`를 설정합니다.
 
-`SKILL.md`에는 YAML 필드, 작성·검수 절차, 완료본 검사 기준이 있습니다. 확인 자료의 원본은 `evidence/`에 둡니다.
+`SKILL.md`에는 YAML 필드, 작성·검수 절차, 완료본 작성 기준이 있습니다. 확인 자료의 원본은 `evidence/`에 둡니다.
