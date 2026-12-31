@@ -5,7 +5,7 @@ description: "Use when creating, revising, or generating an analysis report PDF 
 
 # YAML 기반 분석 보고서 PDF
 
-이 스킬은 재사용 가능한 **분석 보고서** 템플릿이다. 내용은 `report.md` 첫머리의 YAML이 소유하고 Pandoc 템플릿이 반복 구조와 조판을 맡는다. 별도 보고서 JSON이나 Lua 필터를 만들지 않는다. 도식은 `diagram-design-system`을 따른다.
+이 스킬은 재사용 가능한 **분석 보고서** 템플릿이다. 내용은 `report.md` 첫머리의 YAML이 소유하고 Pandoc 템플릿이 반복 구조와 문서 표현을 맡는다. 별도 보고서 JSON이나 Lua 필터를 만들지 않는다. 도식은 `diagram-design-system`을 따른다.
 
 ## 시작과 빌드
 
