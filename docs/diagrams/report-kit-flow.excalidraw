@@ -22,12 +22,12 @@
       "frameId": null,
       "index": "a0",
       "roundness": null,
-      "seed": 463628950,
+      "seed": 198352982,
       "version": 2,
-      "versionNonce": 2131952150,
+      "versionNonce": 210757590,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391934,
+      "updated": 1798713882996,
       "link": null,
       "locked": false,
       "text": "보고서 작성과 빌드 구조",
@@ -59,21 +59,21 @@
       "frameId": null,
       "index": "a1",
       "roundness": null,
-      "seed": 905949642,
+      "seed": 1214691338,
       "version": 3,
-      "versionNonce": 975927818,
+      "versionNonce": 1313384522,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "MZKiOeHT9ixPgQJbK99Qc"
+          "id": "akoAAv_ClWq7sfDX0i5QL"
         },
         {
           "id": "free-edge-0",
           "type": "arrow"
         }
       ],
-      "updated": 1798713391935,
+      "updated": 1798713882997,
       "link": null,
       "locked": false
     },
@@ -96,21 +96,21 @@
       "frameId": null,
       "index": "a2",
       "roundness": null,
-      "seed": 1885644758,
+      "seed": 1619535254,
       "version": 3,
-      "versionNonce": 1616979210,
+      "versionNonce": 39138122,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "-9p9UNUGTaQq5uPtB6ESX"
+          "id": "PrAeH4HvKIB-pyy-VUksO"
         },
         {
           "id": "free-edge-2",
           "type": "arrow"
         }
       ],
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false
     },
@@ -133,14 +133,14 @@
       "frameId": null,
       "index": "a3",
       "roundness": null,
-      "seed": 863692938,
+      "seed": 1739007690,
       "version": 4,
-      "versionNonce": 242150026,
+      "versionNonce": 753166538,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "PFioVFg5Aq_kNU1s-g9CB"
+          "id": "-ewo92VowOGc4BbEeJmS1"
         },
         {
           "id": "free-edge-2",
@@ -151,7 +151,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false
     },
@@ -174,14 +174,14 @@
       "frameId": null,
       "index": "a4",
       "roundness": null,
-      "seed": 74267926,
+      "seed": 651887318,
       "version": 4,
-      "versionNonce": 1746321098,
+      "versionNonce": 1887036682,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "d0kC3MJAGOB2RHQVzXOCU"
+          "id": "Nu-rcp48uQeARNpy_G-lu"
         },
         {
           "id": "free-edge-3",
@@ -192,7 +192,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false
     },
@@ -215,14 +215,14 @@
       "frameId": null,
       "index": "a5",
       "roundness": null,
-      "seed": 836847434,
+      "seed": 174833034,
       "version": 5,
-      "versionNonce": 153638282,
+      "versionNonce": 1590473674,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "2blcTmu853Efivyw1VXqW"
+          "id": "2Hq1gal7gxPU-5ZT7FCqb"
         },
         {
           "id": "free-edge-0",
@@ -237,7 +237,7 @@
           "type": "arrow"
         }
       ],
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false
     },
@@ -260,21 +260,21 @@
       "frameId": null,
       "index": "a6",
       "roundness": null,
-      "seed": 1295067734,
+      "seed": 1902131222,
       "version": 3,
-      "versionNonce": 236158538,
+      "versionNonce": 519853194,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "NCieZ8zPvd8Y_vs9fykWd"
+          "id": "p2KDoTGoEJrZDzbc_UyH_"
         },
         {
           "id": "free-edge-1",
           "type": "arrow"
         }
       ],
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false
     },
@@ -297,17 +297,17 @@
       "frameId": null,
       "index": "a7",
       "roundness": null,
-      "seed": 965594634,
+      "seed": 2112846922,
       "version": 4,
-      "versionNonce": 1810400150,
+      "versionNonce": 372005206,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "cIwzS6cYJviyjJMyM3oNj"
+          "id": "ZqEDWjj-21-84s22WRKr8"
         }
       ],
-      "updated": 1798713391935,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "points": [
@@ -358,12 +358,12 @@
       "frameId": null,
       "index": "a8",
       "roundness": null,
-      "seed": 1233481622,
+      "seed": 940361046,
       "version": 4,
-      "versionNonce": 1254168086,
+      "versionNonce": 786070486,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "points": [
@@ -410,12 +410,12 @@
       "frameId": null,
       "index": "a9",
       "roundness": null,
-      "seed": 259751114,
+      "seed": 806183690,
       "version": 4,
-      "versionNonce": 762775702,
+      "versionNonce": 1598160470,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "points": [
@@ -462,12 +462,12 @@
       "frameId": null,
       "index": "aA",
       "roundness": null,
-      "seed": 1436486870,
+      "seed": 741714582,
       "version": 4,
-      "versionNonce": 70408982,
+      "versionNonce": 1351278806,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "points": [
@@ -514,17 +514,17 @@
       "frameId": null,
       "index": "aB",
       "roundness": null,
-      "seed": 558191498,
+      "seed": 457208266,
       "version": 4,
-      "versionNonce": 1490086614,
+      "versionNonce": 1481263254,
       "isDeleted": false,
       "boundElements": [
         {
           "type": "text",
-          "id": "wGtZ4mUSh_xG0_r7JlBDW"
+          "id": "uHIjdiZi9jlPWf7Twzhe0"
         }
       ],
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "points": [
@@ -573,7 +573,7 @@
       "elbowed": false
     },
     {
-      "id": "MZKiOeHT9ixPgQJbK99Qc",
+      "id": "akoAAv_ClWq7sfDX0i5QL",
       "type": "text",
       "x": 82.25100708007812,
       "y": 109.35,
@@ -591,12 +591,12 @@
       "frameId": null,
       "index": "aC",
       "roundness": null,
-      "seed": 1443625366,
+      "seed": 730959702,
       "version": 3,
-      "versionNonce": 1012473878,
+      "versionNonce": 1214301654,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "보고서 원고",
@@ -610,7 +610,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "-9p9UNUGTaQq5uPtB6ESX",
+      "id": "PrAeH4HvKIB-pyy-VUksO",
       "type": "text",
       "x": 90.531005859375,
       "y": 248.35,
@@ -628,12 +628,12 @@
       "frameId": null,
       "index": "aD",
       "roundness": null,
-      "seed": 1690588886,
+      "seed": 680604822,
       "version": 3,
-      "versionNonce": 693703754,
+      "versionNonce": 2136451722,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "도식 명세",
@@ -647,7 +647,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "PFioVFg5Aq_kNU1s-g9CB",
+      "id": "-ewo92VowOGc4BbEeJmS1",
       "type": "text",
       "x": 345.8030090332031,
       "y": 248.35,
@@ -665,12 +665,12 @@
       "frameId": null,
       "index": "aE",
       "roundness": null,
-      "seed": 1325337622,
+      "seed": 1223307734,
       "version": 3,
-      "versionNonce": 61386070,
+      "versionNonce": 53844758,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "DDS 변환기",
@@ -684,7 +684,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "d0kC3MJAGOB2RHQVzXOCU",
+      "id": "Nu-rcp48uQeARNpy_G-lu",
       "type": "text",
       "x": 556.531005859375,
       "y": 248.35,
@@ -702,12 +702,12 @@
       "frameId": null,
       "index": "aF",
       "roundness": null,
-      "seed": 582031702,
+      "seed": 129074966,
       "version": 3,
-      "versionNonce": 1787034378,
+      "versionNonce": 685099338,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "도식 파일",
@@ -721,7 +721,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "2blcTmu853Efivyw1VXqW",
+      "id": "2Hq1gal7gxPU-5ZT7FCqb",
       "type": "text",
       "x": 348.2510070800781,
       "y": 109.35,
@@ -739,12 +739,12 @@
       "frameId": null,
       "index": "aG",
       "roundness": null,
-      "seed": 1731165846,
+      "seed": 895235158,
       "version": 3,
-      "versionNonce": 1813287574,
+      "versionNonce": 1329449046,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "빌드와 검사",
@@ -758,7 +758,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "NCieZ8zPvd8Y_vs9fykWd",
+      "id": "p2KDoTGoEJrZDzbc_UyH_",
       "type": "text",
       "x": 532.3210220336914,
       "y": 109.35,
@@ -776,26 +776,26 @@
       "frameId": null,
       "index": "aH",
       "roundness": null,
-      "seed": 1898920918,
+      "seed": 1270823318,
       "version": 3,
-      "versionNonce": 2065959370,
+      "versionNonce": 581046282,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
-      "text": "PDF · 검사 기록",
+      "text": "PDF · 검사 결과",
       "fontSize": 18,
       "fontFamily": 6,
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "O",
-      "originalText": "PDF · 검사 기록",
+      "originalText": "PDF · 검사 결과",
       "autoResize": true,
       "lineHeight": 1.35
     },
     {
-      "id": "cIwzS6cYJviyjJMyM3oNj",
+      "id": "ZqEDWjj-21-84s22WRKr8",
       "type": "text",
       "x": 246.12001037597656,
       "y": 112.05,
@@ -813,12 +813,12 @@
       "frameId": null,
       "index": "aI",
       "roundness": null,
-      "seed": 918901014,
+      "seed": 1108317910,
       "version": 3,
-      "versionNonce": 1079103446,
+      "versionNonce": 1548635542,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "내용",
@@ -832,7 +832,7 @@
       "lineHeight": 1.35
     },
     {
-      "id": "wGtZ4mUSh_xG0_r7JlBDW",
+      "id": "uHIjdiZi9jlPWf7Twzhe0",
       "type": "text",
       "x": 407.97403717041016,
       "y": 177.55,
@@ -850,12 +850,12 @@
       "frameId": null,
       "index": "aJ",
       "roundness": null,
-      "seed": 312641622,
+      "seed": 1432638998,
       "version": 3,
-      "versionNonce": 39075978,
+      "versionNonce": 280461002,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1798713391936,
+      "updated": 1798713882997,
       "link": null,
       "locked": false,
       "text": "figure 참조",
