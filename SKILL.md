@@ -27,6 +27,7 @@ node build.cjs report.md
 - `events[]`: `id`, `name`, `asset`, `time`, `fact`, `known[]`, `questions[]`, `evidence[]`(선택), `next`(마지막 제외).
 - `events[].questions[]`: `question`, `figure`, `answer`, `status`, `basis`, `history[]`.
 - `history[]`: `stage`, `actor`, `inputs`, `hypotheses[]`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment` 가운데 해당 항목만. `source`는 쓰지 않는다.
+- `history[].hypotheses`가 둘 이상이면 `reason`에 그중 어느 가설을 우선했는지와 그 이유를 적는다. 가설이 없으면 판단을 선택한 이유를 적는다.
 - `impact`: `question`, `confirmed`, `excluded`, `unknown`. `responses[]`: `measure`, `status`, `prerequisite`, `reason`.
 - `sources[]`: `id`, `name`, `locator`, `supports`, `original`. `source` 필드는 넣지 않는다.
 
