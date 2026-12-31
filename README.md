@@ -1,4 +1,4 @@
-# analysis-report-pandoc
+# analysis-report-template
 
 분석 보고서를 **자산 토폴로지 위의 큰 사건 흐름** 안에 **각 사건의 작은 판단 흐름**을 종속시켜 작성하기 위한 Pandoc 템플릿이자 빌드 도구입니다.
 

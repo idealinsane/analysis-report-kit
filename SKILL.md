@@ -1,5 +1,5 @@
 ---
-name: "analysis-report-pandoc"
+name: "analysis-report-template"
 description: "Use when creating, revising, or generating a Korean analysis report PDF (분석 보고서) from Markdown YAML with the approved Pandoc template. Covers first-page table of contents, plain-language report context, provisional drafts, optional screenshot evidence, descriptive headings, monochrome typography with blue/red emphasis, minimal hyperlinks, cell-bordered tables, and Diagram Design System diagrams."
 ---
 
