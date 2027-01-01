@@ -35,4 +35,4 @@ node build.cjs report.md
 
 Node.js 20 이상, Pandoc, Chrome 또는 Chromium이 필요합니다. 실행 파일 위치를 자동으로 찾지 못하면 `PANDOC`과 `CHROME_PATH`를 설정합니다.
 
-`SKILL.md`에는 YAML 필드, 작성·검수 절차, 완료본 작성 기준이 있습니다. 확인 자료의 원본은 `evidence/`에 둡니다.
+`SKILL.md`와 `references/`에는 공통 원칙, 문장·표현 규칙, 구조 항목별 필드 규칙, 완료본 검사 기준이 있습니다. 확인 자료의 원본은 `evidence/`에 둡니다.
