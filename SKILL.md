@@ -32,6 +32,7 @@ node build.cjs report.md
 | 계층 | 문서 | 적용 범위 |
 |---|---|---|
 | 작업 경로 | `references/workflows/` | 파이프라인 결과 / 수동 분석 시작·인터뷰 절차 |
+| 에이전트 | [agents/report-writer.md](agents/report-writer.md) | 보고서 작성 에이전트의 입력·산출물·절차 |
 | L1 공통 | [references/common.md](references/common.md) | 모든 항목의 사실·범위·문장·보안 원칙 |
 | L2 문장 | [references/prose.md](references/prose.md) | 제목과 문장 표현 |
 | L2 표현 | [references/presentation.md](references/presentation.md) | 첫 페이지, 표, 색, 링크, 머리말·꼬리말 |
