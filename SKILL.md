@@ -12,7 +12,7 @@ description: "Use when creating, revising, or generating an analysis report PDF 
 보고서를 쓰기 전에 데이터가 어느 시점에 만들어졌는지에 따라 경로를 먼저 고른다.
 
 - **파이프라인 실행 결과가 이미 있다** → [파이프라인 결과 경로](references/workflows/pipeline-report.md)
-- **수동 분석을 시작하면서 기록을 쌓는 중이다** → [수동 분석 경로](references/workflows/manual-analysis.md)
+- **수동 분석을 시작하면서 기록을 쌓는 중이다** → [수동 분석 경로](references/workflows/manual-analysis.md), [인터뷰 진행](references/workflows/manual-interview.md)
 
 파이프라인 결과를 먼저 고정한 뒤 수동 분석을 이어가는 경우에는 파이프라인 경로로 시작하고, 이후 기록은 수동 분석 경로의 기록 방식을 붙인다. 두 경로 모두 아래 공통·항목 규칙을 따른다.
 
@@ -31,7 +31,7 @@ node build.cjs report.md
 
 | 계층 | 문서 | 적용 범위 |
 |---|---|---|
-| 작업 경로 | `references/workflows/` | 파이프라인 결과 / 수동 분석 시작 절차 |
+| 작업 경로 | `references/workflows/` | 파이프라인 결과 / 수동 분석 시작·인터뷰 절차 |
 | L1 공통 | [references/common.md](references/common.md) | 모든 항목의 사실·범위·문장·보안 원칙 |
 | L2 문장 | [references/prose.md](references/prose.md) | 제목과 문장 표현 |
 | L2 표현 | [references/presentation.md](references/presentation.md) | 첫 페이지, 표, 색, 링크, 머리말·꼬리말 |
