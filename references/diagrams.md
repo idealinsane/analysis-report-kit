@@ -1,5 +1,16 @@
 # 다이어그램
 
+## 원고에서 입력을 만든다
+
+- `report.md`의 본문이 의미의 기준이다. `diagram-needs.md`, `.mmd`, `.config.json`은 원고에서 파생한 작업 입력이며 원고보다 우선하지 않는다.
+- 노드·관계·방향·순서·대안 상태·강조 대상은 원고의 해당 절에서 뽑는다.
+  - 역할 관계도: `roles.description`, `roles.basis`
+  - 전체 자산 토폴로지: `topology.description`, `events[].asset`, `events[].time`, 분석 단계 순서
+  - 질문 판단 근거도: `questions[].question`, `answer`, `basis`, `history[].hypotheses`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment`
+- 원고에 없는 노드·관계를 추가하거나, 원고의 핵심 관계를 도식에서 빼지 않는다. 배치·모드·색·라벨 규칙은 DDS 문서에서 정한다.
+- 원고를 수정하면 같은 변경을 DDS 입력에 반영하고 SVG를 다시 생성한다. 완성된 SVG만 고쳐 원고와 도식을 맞추지 않는다.
+- `diagram-needs.md`는 원고에서 뽑은 요구를 정리한 메모다. 원고와 충돌하면 원고를 고친 뒤 `diagram-needs.md`와 DDS 입력을 다시 만든다.
+
 `diagram-design-system`을 따르고 공식 변환기로 `.svg`와 `.excalidraw`를 생성한다. SVG를 손으로 고치지 않는다.
 
 - 관계도·전체도는 `topology`를 우선한다. `topology`의 두 행·이웃 열 제약으로 필요한 자산 연결을 모두 보존할 수 없으면 `free`로 그린다. 판단 근거는 `flow`로 그리며, 관측 기록에서 추론과 대표 답으로 이어지는 경로와 기각·보류 대안을 한 도식에 둔다. 판단 하나당 도식 하나이며, 대안 상태는 노드 라벨에 적는다.
