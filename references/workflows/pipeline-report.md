@@ -20,7 +20,7 @@
 6. **판단 이력 채우기**: `history[]`에는 기록에 있는 `stage`, `actor`, `inputs`, `hypotheses[]`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment`만 적는다. 가설이 둘 이상이면 `reason`에 우선한 가설과 이유를 적는다. 판단이 바뀐 과정은 지우거나 합치지 말고 검토 차례로 남긴다.
 7. **최종 판단과 교훈**: `impact`의 `question`, `confirmed`, `excluded`, `unknown`을 확인 범위대로 나눈다. `responses[]`의 `measure`, `status`, `prerequisite`, `reason`과 `retrospective`를 기록에 근거해 적는다.
 8. **관계·전체도 설명과 개요**: `roles`의 `description`, `basis`와 `topology`의 `description`을 적는다. 본문 결론이 정리된 뒤 `overview`의 `headline`, `summary`, `scope`, `points`를 쓰고 제목을 확정한다. 같은 내용을 개요와 본문에서 반복하지 않는다.
-9. **도식 만들기**: [diagrams.md](../diagrams.md)에 따라 `report.md`에서 DDS 입력을 추출해 `diagram-design-system` 도식을 만든다. `roles`와 `topology`는 `topology` 모드, 질문마다 판단 근거 도식 하나를 둔다. 노드·관계·순서·대안은 원고의 `roles`, `topology`, `events`, `questions`, `history`와 대조하고, 확인된 분석 단계와 사실만 배치하며 실행되지 않은 계획 노드를 넣지 않는다. 만든 파일을 각 `figure`에 연결한다.
+9. **도식 만들기**: [diagrams.md](../diagrams.md)에 따라 `report.md`에서 DDS 입력을 추출해 `diagram-design-system` 도식을 만든다. 전체 자산도는 자산 구조 Layer 1과 정보 획득·횡적 이동 Layer 2를 `layers`로 겹치고, 확인 시점 전의 호스트명·계정명은 쓰지 않는다. `roles`와 `topology`는 `topology` 모드, 질문마다 판단 근거 도식 하나를 둔다. 노드·관계·순서·대안은 원고의 `roles`, `topology`, `events`, `questions`, `history`와 대조하고, 확인된 분석 단계와 사실만 배치하며 실행되지 않은 계획 노드를 넣지 않는다. 만든 파일을 각 `figure`에 연결한다.
 10. **빌드와 대조**: [checks.md](../checks.md)에 따라 빌드한다. 확인 문장을 `sources[]`와 대조하고 분석 단계 순서를 원본 시각이나 로그 순서와 대조한다. 기록 검토가 끝난 뒤에만 `finalized: true`로 바꾼다.
 
 ## 마치기 전에
