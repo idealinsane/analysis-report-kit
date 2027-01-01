@@ -7,7 +7,7 @@
 - 노드·관계·방향·순서·대안 상태·강조 대상은 원고의 해당 절에서 뽑는다.
   - 역할 관계도: `roles.description`, `roles.basis`
   - 전체 자산 토폴로지: `topology.description`, `events[].asset`, `events[].time`, 분석 단계 순서
-  - 질문 판단 근거도: `questions[].question`, `answer`, `basis`, `history[].hypotheses`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment`
+  - 질문 판단 근거도: `questions[].question`, `answer`, `basis`, `history[].hypotheses`, `selected_hypothesis`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment`
 - 원고에 없는 노드·관계를 추가하거나, 원고의 핵심 관계를 도식에서 빼지 않는다. 배치·모드·색·라벨 규칙은 DDS 문서에서 정한다.
 - 원고를 수정하면 같은 변경을 DDS 입력에 반영하고 SVG를 다시 생성한다. 완성된 SVG만 고쳐 원고와 도식을 맞추지 않는다.
 - 전체 자산도는 Layer 1 자산 구조 위에 Layer 2 정보·이동을 `layers`로 겹치고, 같은 머신의 여러 서비스는 `free` 모드의 `groups` 박스 하나로 묶는다. Layer 2는 `events`, `questions`, `history`와 `topology.description`의 정보 획득·횡적 이동에서 뽑고, DDS 입력의 `layers.annotations`·`layers.order`로 옮긴다. 표현은 도식의 밀도와 설명 방식에 따라 `layers.presentation.kind`를 고른다. 분석 단계가 여러 자산에 퍼지거나 같은 자산에 겹쳐 지시선이 복잡해지면 `badges`, 주석이 적고 자산 가까이에 긴 설명을 두거나 지시선 방향이 의미를 가지면 `cards`를 쓴다.

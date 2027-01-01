@@ -70,3 +70,4 @@ li::marker{color:#000}
 .tocpage .edition{margin-bottom:2.5mm}
 .tocpage h1{margin:0 0 2.6mm}
 .report-meta{width:100%;max-width:none;margin:0 0 7mm;break-inside:avoid}.report-meta .row{grid-template-columns:32mm 1fr;margin:0}.report-meta .row+.row{margin-top:-.18mm}.draft .report-meta{margin:4mm 0 0}
+.row.preferred{background:#edf6f4;border-left:.7mm solid #15766b;padding:1mm 2mm}

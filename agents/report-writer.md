@@ -52,7 +52,7 @@
 
 ## 완료 기준
 
-- `report.check.json`에서 `firstMainId: toc`, `metadataRows: 3`, `questionHeadings: []`, `missing: 0`, `broken: 0`, `incomplete: 0`, `reasonless: 0`을 만족한다.
+- `report.check.json`에서 `firstMainId: toc`, `metadataRows: 3`, `questionHeadings: []`, `missing: 0`, `broken: 0`, `incomplete: 0`, `reasonless: 0`, `preferenceless: 0`, `preferenceMismatch: 0`을 만족한다.
 - `diagram-needs.md`가 모든 질문과 역할·전체도 요구를 다룬다.
 - `agent-notes.md`에 원본 경로와 미확인·추론 항목이 남아 있다.
 - 완료하지 못한 부분이 있으면 `finalized: false`로 두고 이유를 적는다.
