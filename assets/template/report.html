@@ -37,7 +37,7 @@ $if(topology)$<section id="topology" class="chapter">
 <div class="cap"><b>03</b>전체 자산 토폴로지와 분석 단계 순서</div>
 <h2>자산 연결을 따라 확인된 영향 경로</h2>
 $if(topology.description)$<div class="">$topology.description$</div>$endif$$if(topology.figure)$<img src="$topology.figure$" alt="자산 위에 표시한 분석 단계의 위치와 순서">$endif$
-$if(events)$<h3>분석 단계 목록</h3><div class="index">$for(events)$<a href="#$events.id$"><span><b>$events.name$</b></span></a>$endfor$</div>$endif$
+$if(events)$<h3>분석 단계 목록</h3><div class="index">$for(events)$<a href="#$events.id$"><span><b>$events.name$</b></span><div>$events.fact$</div></a>$endfor$</div>$endif$
 $if(topology.note)$<aside><b>해석할 때 주의할 점</b>$topology.note$</aside>$endif$
 </section>$endif$
 $if(events)$<section id="details">
