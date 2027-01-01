@@ -35,7 +35,7 @@ node build.cjs report.md
 | 에이전트 | [agents/report-writer.md](agents/report-writer.md) | 보고서 작성 에이전트의 입력·산출물·절차 |
 | L1 공통 | [references/common.md](references/common.md) | 모든 항목의 사실·범위·문장·보안 원칙 |
 | L2 문장 | [references/prose.md](references/prose.md) | 제목과 문장 표현 |
-| L2 용어 | [references/terminology.md](references/terminology.md) | 첫 등장 설명과 재귀적 배경 풀이 |
+| L2 용어 | [references/terminology.md](references/terminology.md) | 보고서별 용어 선택·첫 등장 설명·재귀 풀이 규칙 |
 | L2 표현 | [references/presentation.md](references/presentation.md) | 첫 페이지, 표, 색, 링크, 머리말·꼬리말 |
 | L2 도식 | [references/diagrams.md](references/diagrams.md) | DDS 입력·배치·강조·파일 연결 |
 | L2 검사 | [references/checks.md](references/checks.md) | 진행본·완료본, 빌드 검사, 배포 전 확인 |
