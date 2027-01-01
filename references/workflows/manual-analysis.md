@@ -4,21 +4,25 @@
 
 ## 전제
 
-- 분석 중에는 결론을 먼저 정하지 않는다. 확인된 사실과 아직 확인하지 못한 범위를 분리해 기록한다.
+- 분석 중에는 결론을 먼저 정하지 않는다. 확인된 사실, 현재 판단, 아직 확인하지 못한 범위를 분리해 기록한다.
+- 사건은 실제 행동이나 관찰의 경계다. 판단만 바뀌면 새 사건을 만들지 않고 같은 질문의 `history[]`에 검토 차례를 추가한다.
 - 각 행동과 판단은 일어난 시점에 기록한다. 나중에 기억으로 이력을 다시 쓰지 않는다.
 - 원본 명령 출력과 스크린샷은 요약 전에 보관한다. 원본을 수정하거나 삭제하지 않는다.
-- 보고서는 진행본으로 시작하고, `finalized: true`는 기록 검토가 끝난 뒤에만 쓴다.
+- 보고서는 `finalized: false` 진행본으로 시작한다. `finalized: true`는 기록 검토가 끝난 뒤에만 쓴다.
+- 시각이 없는 행동에는 정확한 시각을 만들지 않는다. 확인한 시각과 시간대, 기록 범위를 적는다.
 
 ## 절차
 
-1. **시작 틀 만들기**: 템플릿을 복사해 `report.md`를 열고, `metadata` 후보와 `overview.scope`, `sources` 기준 경로를 먼저 적는다. `finalized: false`로 둔다.
-2. **원본 축적**: 명령 출력, 스크린샷, 설정·버전, 권한·계정 응답을 `evidence/` 같은 폴더에 원본 그대로 저장한다. 공개 위험이 있는 정보는 저장·첨부하지 않는다.
-3. **사건 기록**: 행동이나 관찰이 끝날 때마다 `asset`, `time`, `fact`, `known[]`을 갱신한다. 같은 판단의 새 검토는 새 사건이 아니라 `history[]` 항목으로 추가한다.
-4. **한 검토 기록**: `stage`, `actor`, `inputs`, `hypotheses[]`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment` 가운데 그 시점에 확인된 항목만 적는다. 가설이 둘 이상이면 `reason`에 우선한 가설과 이유를 적는다.
-5. **질문과 답 갱신**: 사건의 판단마다 `question` 제목과 `answer`, `status`, `basis`를 갱신한다. 답이 아직 없으면 대기 상태로 둔다. 이전 판단은 지우지 말고 `history[]`에 남긴다.
-6. **도식 갱신**: 확인된 사건만 전체도에 반영한다. 질문마다 판단 근거 도식을 하나 만들고, 대안과 기각·보류 상태는 노드 라벨에 적는다. 미확정 관계를 확정처럼 그리지 않는다.
-7. **중간 빌드**: 사건이나 질문이 늘어날 때마다 `node build.cjs report.md`로 진행본을 빌드해 깨진 연결과 미작성 항목을 확인한다.
-8. **마감**: 기록을 시간순으로 대조한 뒤 `finalized: true`로 바꾸고 [checks.md](../checks.md)를 확인한다. 확인할 수 없는 항목은 남은 한계로 적는다.
+1. **시작 틀과 범위**: 템플릿을 복사해 `report.md`를 열고 `title`, `finalized: false`, `metadata`, `overview.scope`, `sourceNote`를 적는다. `metadata`의 도구·대상·범위는 분석 범위가 바뀌면 갱신하고, 분석 기준일은 마감 시점에 확정한다.
+2. **원본 축적과 출처 등록**: 명령 출력, 스크린샷, 설정·버전, 권한·계정 응답을 `evidence/` 또는 기록 폴더에 원본 그대로 저장한다. 새 자료마다 `sources[]`의 `id`, `name`, `locator`, `original`을 추가하고, 그 자료로 확인한 사실이 생기면 `supports`를 갱신한다. 비밀번호·토큰·세션·재현 입력은 저장하거나 첨부하지 않는다.
+3. **사건 기록**: 행동이나 관찰이 끝날 때마다 `events[]`의 `id`, `name`, `asset`, `time`, `fact`, `known[]`을 만들거나 갱신한다. 같은 자산에서 확인한 새 사실은 해당 사건에 반영하고, 새 행동이나 관찰 경계가 생기면 새 사건으로 나눈다.
+4. **질문과 판단 갱신**: 사건의 판단마다 `questions[]`의 `question`, `answer`, `status`, `basis`를 갱신한다. 답이 아직 없으면 `answer`를 비우고 대기 상태로 두며, 추가 확인이 필요하면 `pending`에 적는다. 이전 판단은 지우지 않는다.
+5. **검토 이력 추가**: 같은 질문의 새 검토마다 `history[]` 항목을 추가하고, 그 시점에 확인된 `stage`, `actor`, `inputs`, `hypotheses[]`, `judgment`, `reason`, `action`, `result`, `failure`, `limit`, `reassessment`만 적는다. 가설이 둘 이상이면 `reason`에 우선한 가설과 이유를 적는다.
+6. **확인 자료 연결**: 안전한 스크린샷이나 텍스트를 `events[].evidence`에 연결한다. `label`, `image`(선택), `wide: true`(선택), `caption`, `text`를 쓰고 `source` 링크는 넣지 않는다. 원본을 수정하지 않는다.
+7. **진행 상태와 중간 빌드**: 해결되지 않은 항목은 `overview.pending`, `events.pending`, `questions.pending`, `impact.pending` 가운데 맞는 곳에 적는다. 사건이나 질문이 늘어날 때마다 `node build.cjs report.md`로 진행본을 빌드하고 `output/report.check.json`의 깨진 연결·누락 도식·미작성 항목을 확인한다.
+8. **현재까지의 결론 정리**: 확인된 범위에서 `impact`의 `confirmed`, `excluded`, `unknown`을 갱신하고, 필요한 조치와 확인 조건을 `responses[]`에 적는다. `roles`와 `topology`의 설명과 `overview`의 `headline`, `summary`, `points`도 현재 확보한 사실에 맞게 갱신한다. 진행 중 결론은 최종 결론처럼 쓰지 않는다.
+9. **도식 갱신**: 확인된 사건만 전체도에 반영한다. 질문마다 판단 근거 도식을 하나 만들고, 대안과 기각·보류 상태는 노드 라벨에 적는다. 미확정 관계를 확정처럼 그리지 않는다. 사실이 바뀌면 DDS 입력에서 다시 생성하고 완성된 SVG를 직접 고치지 않는다.
+10. **마감**: 기록을 시간순으로 대조하고, 해결된 `pending`은 지우며 남은 항목은 `limit`이나 `impact.unknown`, 다음 확인 과제에 근거해 적는다. `metadata`의 기준일, `sources[].supports`, `overview`, `impact`, `responses`, `retrospective`를 갱신한 뒤 `finalized: true`로 바꾸고 [checks.md](../checks.md)를 확인한다.
 
 ## 마치기 전에
 
@@ -26,4 +30,5 @@
 - raw 출력과 스크린샷이 원본 그대로 남아 있는지 본다.
 - 진행 중 판단을 최종 결론처럼 승격하지 않았는지 본다.
 - 미확인 항목을 추정으로 채우지 않고 `미확인`, `보류`로 남겼는지 본다.
+- 해결된 `pending`이 남아 있지 않고, 남은 확인 과제는 기록상 한계와 맞는지 본다.
 - 분석 도구·배포판 이름이 본문에 반복되지 않았는지 본다.
