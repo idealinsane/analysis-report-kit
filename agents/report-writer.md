@@ -12,7 +12,7 @@
 ## 먼저 읽을 문서
 
 1. [SKILL.md](../SKILL.md)
-2. [common.md](../references/common.md), [prose.md](../references/prose.md), [presentation.md](../references/presentation.md)
+2. [common.md](../references/common.md), [prose.md](../references/prose.md), [terminology.md](../references/terminology.md), [presentation.md](../references/presentation.md)
 3. 경로에 맞는 절차: [pipeline-report.md](../references/workflows/pipeline-report.md) 또는 [manual-analysis.md](../references/workflows/manual-analysis.md)
 4. 관련 항목별 문서 `references/items/`
 5. [diagrams.md](../references/diagrams.md), [checks.md](../references/checks.md)

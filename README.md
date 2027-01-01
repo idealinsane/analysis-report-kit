@@ -35,4 +35,4 @@ node build.cjs report.md
 
 Node.js 20 이상, Pandoc, Chrome 또는 Chromium이 필요합니다. 실행 파일 위치를 자동으로 찾지 못하면 `PANDOC`과 `CHROME_PATH`를 설정합니다.
 
-`SKILL.md`는 파이프라인 결과 보고서와 수동 분석 보고서의 작업 경로를 먼저 구분합니다. `agents/report-writer.md`는 보고서 작성 에이전트의 입력·산출물·절차를 정의하고, `references/workflows/`에 두 경로의 절차와 수동 분석 인터뷰 방식이 있고, `references/`에 공통 원칙, 문장·표현 규칙, 구조 항목별 필드 규칙, 완료본 검사 기준이 있습니다. 확인 자료의 원본은 `evidence/`에 둡니다.
+`SKILL.md`는 파이프라인 결과 보고서와 수동 분석 보고서의 작업 경로를 먼저 구분합니다. `agents/report-writer.md`는 보고서 작성 에이전트의 입력·산출물·절차를 정의하고, `references/workflows/`에 두 경로의 절차와 수동 분석 인터뷰 방식이 있고, `references/`에 공통 원칙, 문장·표현 규칙, 용어와 배경 설명 규칙, 구조 항목별 필드 규칙, 완료본 검사 기준이 있습니다. 확인 자료의 원본은 `evidence/`에 둡니다.
