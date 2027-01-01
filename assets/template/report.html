@@ -56,6 +56,7 @@ $if(events.questions.history.stage)$<h4>$events.questions.history.stage$ $if(eve
 $if(events.questions.history.inputs)$<div class="row"><b>검토 정보</b><div>$events.questions.history.inputs$</div></div>$endif$
 $if(events.questions.history.hypotheses)$<div class="row hypotheses"><b>당시 가설</b><ul>$for(events.questions.history.hypotheses)$<li>$events.questions.history.hypotheses$</li>$endfor$</ul></div>$endif$
 $if(events.questions.history.selected_hypothesis)$<div class="row preferred"><b>우선 가설</b><div>$events.questions.history.selected_hypothesis$</div></div>$endif$
+$if(events.questions.history.hypothesis_result)$<div class="row preferred-result"><b>우선 가설 결과</b><div>$events.questions.history.hypothesis_result$</div></div>$endif$
 $if(events.questions.history.judgment)$<div class="row"><b>당시 판단</b><div>$events.questions.history.judgment$</div></div>$endif$
 $if(events.questions.history.reason)$<div class="row reason"><b>$if(events.questions.history.hypotheses)$가설 선택 이유$else$선택 이유$endif$</b><div>$events.questions.history.reason$</div></div>$endif$
 $if(events.questions.history.action)$<div class="row"><b>실제 검토</b><div>$events.questions.history.action$</div></div>$endif$
@@ -63,6 +64,7 @@ $if(events.questions.history.result)$<div class="row"><b>실제 결과</b><div>$
 $if(events.questions.history.failure)$<div class="row"><b>실패 원인</b><div>$events.questions.history.failure$</div></div>$endif$
 $if(events.questions.history.limit)$<div class="row"><b>판단의 한계</b><div>$events.questions.history.limit$</div></div>$endif$
 $if(events.questions.history.reassessment)$<div class="row"><b>재평가</b><div>$events.questions.history.reassessment$</div></div>$endif$
+$if(events.questions.history.next_hypothesis)$<div class="row next-hypothesis"><b>다음 우선 가설</b><div>$events.questions.history.next_hypothesis$</div></div>$endif$
 </div>$endfor$
 </section>$endfor$
 $if(events.evidence)$<section class="evidence">
