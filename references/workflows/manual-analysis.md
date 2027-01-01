@@ -15,7 +15,7 @@
 
 ## 절차
 
-1. **시작 틀과 범위**: 템플릿을 복사해 `report.md`를 열고 `title`, `finalized: false`, `metadata`, `overview.scope`, `sourceNote`를 적는다. `metadata`의 도구·대상·범위는 분석 범위가 바뀌면 갱신하고, 분석 일자는 마감 시점에 KST 시작~종료 형식으로 확정한다.
+1. **시작 틀과 범위**: 템플릿을 복사해 `report.md`를 열고 `title`, `finalized: false`, `metadata`, `overview.scope`, `sourceNote`를 적는다. `metadata`의 `분석 도구`와 `분석 대상`은 시작 시점에 확정하고, `분석 일자`는 마감 시점에 KST 시작~종료 형식으로 적는다. 범위는 `overview.scope`에 적는다.
 2. **원본 축적과 출처 등록**: 명령 출력, 스크린샷, 설정·버전, 권한·계정 응답을 `evidence/` 또는 기록 폴더에 원본 그대로 저장한다. 새 자료마다 `sources[]`의 `id`, `name`, `locator`, `original`을 추가하고, 그 자료로 확인한 사실이 생기면 `supports`를 갱신한다. 비밀번호·토큰·세션·재현 입력은 저장하거나 첨부하지 않는다.
 3. **분석 단계 기록**: 행동이나 관찰이 끝날 때마다 `events[]`의 `id`, `name`, `asset`, `time`, `fact`, `known[]`을 만들거나 갱신한다. 같은 자산에서 확인한 새 사실은 해당 분석 단계에 반영하고, 새 행동이나 관찰 경계가 생기면 새 분석 단계으로 나눈다.
 4. **질문과 판단 갱신**: 분석 단계의 판단마다 `questions[]`의 `question`, `answer`, `status`, `basis`를 갱신한다. 답이 아직 없으면 `answer`를 비우고 대기 상태로 두며, 추가 확인이 필요하면 `pending`에 적는다. 이전 판단은 지우지 않는다.
@@ -24,7 +24,7 @@
 7. **진행 상태와 중간 빌드**: 해결되지 않은 항목은 `overview.pending`, `events.pending`, `questions.pending`, `impact.pending` 가운데 맞는 곳에 적는다. 분석 단계나 질문이 늘어날 때마다 `node build.cjs report.md`로 진행본을 빌드하고 `output/report.check.json`의 깨진 연결·누락 도식·미작성 항목을 확인한다.
 8. **현재까지의 결론 정리**: 확인된 범위에서 `impact`의 `confirmed`, `excluded`, `unknown`을 갱신하고, 필요한 조치와 확인 조건을 `responses[]`에 적는다. `roles`와 `topology`의 설명과 `overview`의 `headline`, `summary`, `points`도 현재 확보한 사실에 맞게 갱신한다. 진행 중 결론은 최종 결론처럼 쓰지 않는다.
 9. **도식 갱신**: 확인된 분석 단계만 전체도에 반영한다. 질문마다 판단 근거 도식을 하나 만들고, 대안과 기각·보류 상태는 노드 라벨에 적는다. 미확정 관계를 확정처럼 그리지 않는다. 사실이 바뀌면 DDS 입력에서 다시 생성하고 완성된 SVG를 직접 고치지 않는다.
-10. **마감**: 기록을 시간순으로 대조하고, 해결된 `pending`은 지우며 남은 항목은 `limit`이나 `impact.unknown`, 다음 확인 과제에 근거해 적는다. `metadata`의 기준일, `sources[].supports`, `overview`, `impact`, `responses`, `retrospective`를 갱신한 뒤 `finalized: true`로 바꾸고 [checks.md](../checks.md)를 확인한다.
+10. **마감**: 기록을 시간순으로 대조하고, 해결된 `pending`은 지우며 남은 항목은 `limit`이나 `impact.unknown`, 다음 확인 과제에 근거해 적는다. `metadata`의 `분석 일자`, `sources[].supports`, `overview`, `impact`, `responses`, `retrospective`를 갱신한 뒤 `finalized: true`로 바꾸고 [checks.md](../checks.md)를 확인한다.
 
 ## 마치기 전에
 
