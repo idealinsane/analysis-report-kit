@@ -5,7 +5,7 @@
 <main>
 $if(finalized)$<section id="toc" class="tocpage">
 <h1>$title$</h1>
-<p class="report-context">$edition$</p>
+$if(metadata)$<div class="report-meta">$for(metadata)$<div class="row"><b>$metadata.label$</b><div>$metadata.value$</div></div>$endfor$</div>$endif$
 <h2>목차</h2>
 <div class="toc-list">
 <a class="toc-row" href="#overview"><span class="toc-no">01</span><span class="toc-title">사건 개요</span><span class="toc-page" data-toc="overview">00</span></a>
@@ -19,8 +19,9 @@ $if(sources)$<a class="toc-row" href="#sources"><span class="toc-no">08</span><s
 </div>
 </section>$endif$
 <section id="overview" class="cover">
-$if(finalized)$$else$<div class="edition"><span>분석 진행 중</span> $edition$</div>
-<h1>$title$</h1>$endif$
+$if(finalized)$$else$<div class="edition"><span>분석 진행 중</span></div>
+<h1>$title$</h1>
+$if(metadata)$<div class="report-meta">$for(metadata)$<div class="row"><b>$metadata.label$</b><div>$metadata.value$</div></div>$endfor$</div>$endif$$endif$
 <div class="cap"><b>01</b>사건 개요</div>
 $if(overview.headline)$<div class="lead">$overview.headline$</div>$endif$$if(overview.summary)$<div class="summary">$overview.summary$</div>$endif$$if(overview.scope)$<div class="sub">$overview.scope$</div>$endif$
 $if(overview.pending)$<aside><b>다음 확인 과제</b>$overview.pending$</aside>$endif$

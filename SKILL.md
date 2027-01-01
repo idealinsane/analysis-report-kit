@@ -20,7 +20,8 @@ node build.cjs report.md
 
 ## 원고 구조
 
-- 최상위: `title`, `finalized`, `edition`, `overview`, `roles`, `topology`, `events`, `impact`, `responses`, `retrospective`, `sources`, 선택 `sourceNote`.
+- 최상위: `title`, `finalized`, `metadata`, `overview`, `roles`, `topology`, `events`, `impact`, `responses`, `retrospective`, `sources`, 선택 `sourceNote`.
+- `metadata`: `[{label, value}]`. 분석 도구·대상·범위·기준일을 항목별로 적는다.
 - 8절 순서: 사건 개요 → 주체 관계 → 전체 자산 토폴로지와 사건 순서 → 사건별 상세 분석 → 최종 영향 → 대응·우선순위 → 분석에서 얻은 교훈 → 근거 자료.
 - `overview`: `headline`, `summary`, `scope`, `points: [{label, text}]`.
 - `roles`: `figure`, `description`, `basis`. `topology`: `figure`, `description`. 해석 주의용 `topology.note`는 두지 않는다.
@@ -43,9 +44,9 @@ node build.cjs report.md
 
 ## 첫 쪽 목차와 독자용 정보
 
-- 첫 쪽은 목차다. 제목, `edition`, `목차`, 절·사건 목록과 실제 PDF 쪽 번호를 둔다. `CONTENTS`나 `분석본` 배지는 넣지 않는다.
+- 첫 쪽은 목차다. 제목, `metadata` 표, `목차`, 절·사건 목록과 실제 PDF 쪽 번호를 둔다. `CONTENTS`나 `분석본` 배지는 넣지 않는다.
 - 둘째 쪽부터 `01 사건 개요`를 시작한다. 별도 표지 페이지는 없다.
-- `edition`은 내부 실행명만 나열하지 않는다. 분석 도구나 방법, 대상 환경, 기준일을 풀어 쓴다. 예: “자동 침투 분석 도구 Decepticon의 기본 배포판으로 DarkZeroReturns 연습 환경을 분석한 기록 · 2026년 12월 29일(UTC)”.
+- `metadata`는 문장으로 풀지 않고 `분석 도구`, `분석 대상`, `분석 범위`, `분석 기준일` 같은 항목명과 값으로 나눈다.
 - 머리말은 비고, 꼬리말 오른쪽에는 페이지 번호만 둔다. 보고서 명칭을 머리말·꼬리말에 반복하지 않는다.
 
 ## 제목과 문장
@@ -56,6 +57,13 @@ node build.cjs report.md
 - 씀: `자산 연결을 따라 확인된 영향 경로`, `인증된 입력 경로가 허용한 접근 범위`, `인증된 입력 처리에서 시작된 명령 실행`
 
 빌드가 완료본의 `h1`~`h3`에 물음표가 있으면 실패한다. 전문 용어와 실행 번호는 독자가 이해할 맥락을 함께 적는다.
+
+## 내용 작성
+
+- 문장마다 확인된 사실, 판단, 확인 경계 중 하나를 더한다. 제목·표·앞 문장에서 이미 말한 내용을 다시 요약하지 않는다.
+- 분석 도구, 배포판, 실행 계획 이름과 작업본 경로는 첫 페이지 `metadata`와 `sources`에 적는다. 사건 개요·역할·토폴로지·사건·질문·판단 이력·교훈의 본문에서 “커스텀 native 실행은”, “Stock Decepticon은”처럼 반복하지 않는다.
+- 자료 수집 방식, 보고서 작성 단계, 대상을 다시 공격하지 않았다는 설명은 본문에 넣지 않는다. 분석 범위와 확인·미확인 경계만 적는다.
+- “이 보고서는”, “살펴보았다”, “의미가 있다” 같은 도입부와 평가 문장을 쓰지 않는다.
 
 ## 확인 자료
 
