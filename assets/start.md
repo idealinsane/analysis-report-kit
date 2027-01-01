@@ -8,6 +8,6 @@ metadata:
     value: '대상 환경'
   - label: '분석 범위'
     value: '확인한 자원과 경계'
-  - label: '분석 기준일'
-    value: 'YYYY-MM-DD(UTC)'
+  - label: '분석 일자'
+    value: 'YYYY-MM-DD HH:mm ~ YYYY-MM-DD HH:mm (KST)'
 ---

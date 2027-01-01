@@ -1,6 +1,6 @@
 # evidence
 
-사건별 선택 확인 자료 목록이다. `events[].evidence`에 둔다.
+분석 단계별 선택 확인 자료 목록이다. `events[].evidence`에 둔다.
 
 - 항목 필드: `label`, `image`(선택), `wide: true`(선택), `caption`, `text`.
 - 목록이 없으면 확인 자료 절을 생략한다. 1건은 전체 폭, 2건 이상은 두 열 자동 배치다. `wide: true`는 긴 캡처를 전체 폭으로 둔다.

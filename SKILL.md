@@ -44,7 +44,7 @@ node build.cjs report.md
 
 최상위 필드: `title`, `finalized`, `metadata`, `overview`, `roles`, `topology`, `events`, `impact`, `responses`, `retrospective`, `sources`, 선택 `sourceNote`.
 
-8절 순서: 사건 개요 → 주체 관계 → 전체 자산 토폴로지와 사건 순서 → 사건별 상세 분석 → 최종 영향 → 대응·우선순위 → 분석에서 얻은 교훈 → 근거 자료.
+8절 순서: 분석 개요 → 주체 관계 → 전체 자산 토폴로지와 분석 단계 순서 → 분석 단계별 상세 분석 → 최종 영향 → 대응·우선순위 → 분석에서 얻은 교훈 → 근거 자료.
 
 - [metadata](references/items/metadata.md)
 - [overview](references/items/overview.md)
