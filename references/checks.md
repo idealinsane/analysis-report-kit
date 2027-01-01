@@ -16,7 +16,7 @@ node build.cjs report.md
 ## 빌드 뒤 확인
 
 1. `node build.cjs report.md`가 성공하고 `output/report.check.json`을 남겼는지 본다.
-2. 완료본에서 `firstMainId: toc`, 채워진 `tocPages`, `metadataRows > 0`, `questionHeadings: []`, `missing: 0`, `broken: 0`, `incomplete: 0`을 확인한다.
+2. 완료본에서 `firstMainId: toc`, 채워진 `tocPages`, `metadataRows: 3`, `questionHeadings: []`, `missing: 0`, `broken: 0`, `incomplete: 0`을 확인한다.
 3. PDF를 렌더링해 첫 쪽 목차·제목·메타데이터 표, 둘째 쪽 시작, 표 셀 선, 잘림·겹침, 빈 분기 레인이 없는지 본다.
 4. 표 `근거` 행과 `기술 보고서` 같은 반복 출처 링크가 다시 생기지 않았는지 점검한다.
 5. 배포용으로 `node_modules`·이전 출력·임시 파일을 빼고 원고·템플릿·도식·증거·`README`를 묶는다. 새 폴더에 풀어 오프라인 재빌드하고 구조 검사 결과와 본문을 대조한다.
