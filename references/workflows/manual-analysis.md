@@ -23,7 +23,7 @@
 6. **확인 자료 연결**: 안전한 스크린샷이나 텍스트를 `events[].evidence`에 연결한다. `label`, `image`(선택), `wide: true`(선택), `caption`, `text`를 쓰고 `source` 링크는 넣지 않는다. 원본을 수정하지 않는다.
 7. **진행 상태와 중간 빌드**: 해결되지 않은 항목은 `overview.pending`, `events.pending`, `questions.pending`, `impact.pending` 가운데 맞는 곳에 적는다. 분석 단계나 질문이 늘어날 때마다 `node build.cjs report.md`로 진행본을 빌드하고 `output/report.check.json`의 깨진 연결·누락 도식·미작성 항목을 확인한다.
 8. **현재까지의 결론 정리**: 확인된 범위에서 `impact`의 `confirmed`, `excluded`, `unknown`을 갱신하고, 필요한 조치와 확인 조건을 `responses[]`에 적는다. `roles`와 `topology`의 설명과 `overview`의 `headline`, `summary`, `points`도 현재 확보한 사실에 맞게 갱신한다. 진행 중 결론은 최종 결론처럼 쓰지 않는다.
-9. **도식 갱신**: 원고의 `roles`, `topology`, `events`, `questions`, `history`를 기준으로 DDS 입력을 만든다. 전체 자산도는 자산 구조 Layer 1 위에 정보 획득·횡적 이동 Layer 2를 `layers`로 겹치고, 확인 전 식별자를 뒤에서 발견한 이름으로 바꾸지 않는다. 확인된 분석 단계만 전체도에 반영한다. 질문마다 판단 근거 도식을 하나 만들고, 대안과 기각·보류 상태는 노드 라벨에 적는다. 미확정 관계를 확정처럼 그리지 않는다. 원고가 바뀌면 DDS 입력을 다시 만들고 SVG를 재생성하며, 완성된 SVG를 직접 고치지 않는다.
+9. **도식 갱신**: 원고의 `roles`, `topology`, `events`, `questions`, `history`를 기준으로 DDS 입력을 만든다. 전체 자산도는 `free` 모드에서 자산 구조 Layer 1 위에 정보 획득·횡적 이동 Layer 2를 `layers.style: "badges"`로 겹치고, 같은 머신 서비스는 `groups` 박스로 묶으며, 확인 전 식별자를 뒤에서 발견한 이름으로 바꾸지 않는다. 확인된 분석 단계만 전체도에 반영한다. 질문마다 판단 근거 도식을 하나 만들고, 대안과 기각·보류 상태는 노드 라벨에 적는다. 미확정 관계를 확정처럼 그리지 않는다. 원고가 바뀌면 DDS 입력을 다시 만들고 SVG를 재생성하며, 완성된 SVG를 직접 고치지 않는다.
 10. **마감**: 기록을 시간순으로 대조하고, 해결된 `pending`은 지우며 남은 항목은 `limit`이나 `impact.unknown`, 다음 확인 과제에 근거해 적는다. `metadata`의 `분석 일자`, `sources[].supports`, `overview`, `impact`, `responses`, `retrospective`를 갱신한 뒤 `finalized: true`로 바꾸고 [checks.md](../checks.md)를 확인한다.
 
 ## 마치기 전에
