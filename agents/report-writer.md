@@ -32,11 +32,12 @@
 ## 절차
 
 1. `output_root`에 `assets/`를 복사하고 원본 기록의 경계와 빠진 자료를 먼저 확인한다.
-2. `agent-notes.md`에 원본 경로, 확인한 사실, 해석이 필요한 필드, 미확인 범위를 기록한다.
-3. `pipeline-report.md`의 순서대로 `metadata`, `sources`, `events`, `questions`, `history`, `impact`, `responses`, `retrospective`, `roles`, `topology`, `overview`를 채운다.
+2. `agent-notes.md`에 원본 경로, 확인한 사실, 해석이 필요한 필드, 미확인 범위를 기록한다. 자료에서 뽑은 용어를 `그대로 사용`, `첫 등장 설명`, `원문 유지`, `표현 교체`로 분류한 용어 목록도 함께 둔다.
+3. `pipeline-report.md`의 순서대로 `metadata`, `sources`, `events`, `questions`, `history`, `impact`, `responses`, `retrospective`, `roles`, `topology`, `overview`를 채운다. 개요 첫 1~2문장에는 대상 서비스와 핵심 객체의 배경을 먼저 쓴다.
 4. 각 질문의 판단 근거와 전체 흐름을 `diagram-needs.md`에 정리한다.
 5. 제목과 설명형 질문 제목을 점검하고, 진행본 빌드로 `output/report.check.json`을 확인한다.
 6. 도식이 연결되고 기록 대조가 끝나면 `finalized: true`로 바꾸고 [checks.md](../references/checks.md)를 확인한다. 끝내지 못한 항목은 `agent-notes.md`와 `pending`에 남긴다.
+7. 완성 전에 `agent-notes.md`의 용어 분류를 다시 보며, 첫 등장 설명·핵심 객체 배경·약어 풀이·역할 정확성을 본문에서 확인한다.
 
 ## 지켜야 할 것
 
