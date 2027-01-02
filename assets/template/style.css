@@ -73,3 +73,4 @@ li::marker{color:#000}
 .row.preferred{background:#edf6f4;border-left:.7mm solid #15766b;padding:1mm 2mm}
 .row.next-hypothesis{background:#f3f7f8;border-left:.7mm solid #7f9ba4;padding:1mm 2mm}
 .row.preferred-result{padding:0 2mm}
+.row.experiment{background:#f7fbfa;border-left:.7mm solid #9ab8c0;padding:1mm 2mm}
